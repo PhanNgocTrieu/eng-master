@@ -1,10 +1,8 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import { Filter, Search, Loader2 } from "lucide-react";
 import { CourseCard } from "@/components/ui";
-import { ROUTES } from "@/constants/config";
 import { createClient } from "@/lib/supabase/client";
 import type { Course } from "@/types";
 
@@ -93,8 +91,8 @@ export default function CoursesPage() {
                                     key={level.value}
                                     onClick={() => setSelectedLevel(level.value)}
                                     className={`px-4 py-1.5 rounded-full text-sm font-medium whitespace-nowrap transition-colors ${selectedLevel === level.value
-                                            ? "bg-primary-600 text-white"
-                                            : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
+                                        ? "bg-primary-600 text-white"
+                                        : "bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
                                         }`}
                                 >
                                     {level.label}
